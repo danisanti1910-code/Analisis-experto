@@ -1,0 +1,31 @@
+export const categoriaOptions = [
+  'Desarrollo de Software',
+  'Investigación',
+  'Data e Inteligencia',
+  'UX/UI',
+  'Digitalización de procesos',
+  'Optimización de procesos',
+  'Capacitación y formación',
+  'Consultoría Legal',
+  'Consultoría Financiera y Contable',
+  'Consultoría de Ventas',
+  'Consultoría Científica',
+  'Marketing Digital',
+  'Branding y Diseño',
+  'Diseño y desarrollo de maquinaria',
+  'Automatización Industrial',
+  'Prototipado y diseño de producto',
+  'Desarrollo de producto',
+];
+
+export const objetivosOptions = [
+  'Quiero incrementar mis ventas',
+  'Quiero automatizar mis procesos',
+  'Quiero mejorar y bajar el costo de mi operación',
+  'Quiero mejorar la satisfacción de mis clientes',
+  'Quiero expandir mis operaciones',
+  'Quiero implementar nuevas tecnologías',
+  'Quiero desarrollar un producto o un servicio',
+  'Quiero poder generar información de mi negocio/proyecto',
+  'Quiero capacitarme',
+];
